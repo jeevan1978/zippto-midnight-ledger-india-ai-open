@@ -1,0 +1,2 @@
+# Preserve the verified audit bytes across Windows and Linux checkouts.
+evidence/g2_audit.csv -text

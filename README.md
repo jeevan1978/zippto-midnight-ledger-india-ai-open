@@ -6,7 +6,7 @@ An interactive analysis of Zippto's midnight-to-4 AM delivery economics and rand
 
 ## Live dashboard
 
-See the repository description for the hosted dashboard link.
+[Open the live Midnight Ledger dashboard](https://zippto-midnight-ledger.streamlit.app/)
 
 ## Run locally
 
