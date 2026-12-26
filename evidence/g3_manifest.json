@@ -1,0 +1,32 @@
+{
+  "g2_build_fingerprint": "abcb1f5599a0d8367c1015fb27b372ea714bfd1265fb2e804c8d7ed0ea842946",
+  "code_sha256": {
+    "src/g3.py": "b1d2fd4fc39d74579f6be59b7e907af6c51cb00f5c74c1a3b831d5e235adc777",
+    "src/g3_independent.py": "3183669cc863780b972a8d55985dde77652a555696cb16406f2e8c1db70f6f1b",
+    "sql/g3/analysis/break_even.sql": "2772a337fd56492d7659dff7302f3316bceefdd0f31aa4fa898622ce7554bb55",
+    "sql/g3/analysis/empty_nights.sql": "d558ee952fb7aede3f2f0b19b38b8895828f1707e7379fbd3a953a1500336201",
+    "sql/g3/analysis/hourly.sql": "0684bb11dcbc252ed61cfbc09e307ebb3b6c4c90799a4b4a0d1edd70a536f9a4",
+    "sql/g3/analysis/hourly_coverage.sql": "245419e9c45e9370d1aeca1304c2149ac621a1b3f080be77dc6670362cccbcf5",
+    "sql/g3/analysis/rollup.sql": "5839817021e079c678d063fe136823e5109a716ddc5c8235e43183e2f520345f",
+    "sql/g3/financial_model.sql": "77e79d65adaafe31f9e24785e90c56bc7413f00aa64b3d6cc44228273dcc7227",
+    "sql/g3/questions/q01.sql": "9911ed2b3c447f3b13995f25eb7ec0f8c2b1670e7bc0c96c11886ec77f15db51",
+    "sql/g3/questions/q02.sql": "04f717c7b9fb974db23ab0e5c73bd9c4f91b553f2cce59e40f25b6745a883f3d",
+    "sql/g3/questions/q03.sql": "a8f84a82c0c4a976c4d97bd08264b63c25eed9a1754a196332a65795ea7a0451",
+    "sql/g3/questions/q04.sql": "6d3b918f2e68af26467132ac17b7351c4be18c468b91059e982d2d75c459dbd1",
+    "sql/g3/questions/q05.sql": "d0a87e00334805da6a1fe78a6b732f7134795ed7774aa71734b3b8db59c9228b",
+    "sql/g3/questions/q06.sql": "d4dc5a5a66c1814cc7e94f732f6683a5a25f1bedad9dbe45b1ac718f19e730a9",
+    "sql/g3/questions/q07.sql": "1a747c6af1ec344e7b81c86cbfd6f8c0da9f7fe5e43fe9f0c7dd49c26fcf5857",
+    "sql/g3/questions/q08.sql": "95678f326e63809a1753c63f20480f1f3d1a82ffafdd7cee4da1a92b5c6f6681",
+    "sql/g3/questions/q09.sql": "20ed24d6b7ba20e4829b02e4b3b9bc1df6dc84e7b361eb99ffd0a50cfffc6adc",
+    "sql/g3/questions/q10.sql": "140a80ab7f6c0635f7693e695adbbd1dde213c1f68b1ffc01a507b80d171db4c",
+    "sql/g3/questions/q11.sql": "160ac22364141a371f9ca0e3af83828b40c4bf3b5ed93f0588acb8230ca479b1",
+    "sql/g3/questions/q12.sql": "72ef57a1d1f7da66003b2bf216091856039ee729b60a554ca653a24de6065dee"
+  },
+  "evidence_sha256": {
+    "g3_answer_table.md": "2510d22dcdf6ee8e13522bd21a874b743f5e0483b658b0f82036ccdd291d91d5",
+    "g3_answers.json": "53723f086dea9fa380de63a9aa6f9cfbaea8859a3a41bbb3c60f3ae75f2c7257",
+    "g3_economics.json": "0e828e768c973a728137b6dbfe406f7611b8f6e51ef31ccfbb8fe65ad11bfed2",
+    "g3_reconciliation.json": "84e533236dc3b112d65ecbe49e1e696024f822d958f5fc9d0faa9a1791501894"
+  },
+  "status": "PASS"
+}

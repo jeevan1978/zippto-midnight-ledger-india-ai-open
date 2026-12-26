@@ -1,0 +1,1 @@
+"""Aggregate-only Streamlit dashboard."""

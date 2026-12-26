@@ -1,0 +1,760 @@
+{
+  "metrics": [
+    {
+      "metric": "night_conversion",
+      "unit": "percentage points",
+      "free": 21.528106929566786,
+      "control": 21.17500717634676,
+      "difference": 0.3530997532200236,
+      "relative_lift_pct": 1.6675307369645065,
+      "ci95": [
+        -0.43077856613754906,
+        1.136827649796898
+      ],
+      "p_value": 0.3772794577213896,
+      "method": "Newcombe-Wilson difference CI, pooled two-proportion z test",
+      "holm_secondary_p": 0.7545589154427792,
+      "n_free": 21098,
+      "n_control": 20902,
+      "role": "secondary"
+    },
+    {
+      "metric": "night_orders",
+      "unit": "orders/assigned user",
+      "free": 0.74670584889563,
+      "control": 0.6501291742416994,
+      "difference": 0.0965766746539306,
+      "relative_lift_pct": 14.854997818945147,
+      "ci95": [
+        0.06696001601422705,
+        0.12619333329363416
+      ],
+      "p_value": 1.6609750493178342e-10,
+      "method": "Welch user-level",
+      "bootstrap_ci95": [
+        0.06640337945137474,
+        0.12572492451740375
+      ],
+      "bootstrap_relative_ci95": [
+        10.047893534937307,
+        19.718700725683952
+      ],
+      "n_free": 21098,
+      "n_control": 20902,
+      "role": "primary"
+    },
+    {
+      "metric": "night_cm",
+      "unit": "INR/assigned user",
+      "free": 27.821053189875816,
+      "control": 40.298439871782605,
+      "difference": -12.47738668190679,
+      "relative_lift_pct": -30.96245592039306,
+      "ci95": [
+        -14.15544819264367,
+        -10.79932517116991
+      ],
+      "p_value": 5.502783936402812e-48,
+      "method": "Welch user-level",
+      "bootstrap_ci95": [
+        -14.209135148206087,
+        -10.871116825649455
+      ],
+      "bootstrap_relative_ci95": [
+        -34.369173764509995,
+        -27.634284528311188
+      ],
+      "n_free": 21098,
+      "n_control": 20902,
+      "role": "decision guardrail"
+    },
+    {
+      "metric": "night_cm_refund",
+      "unit": "INR/assigned user",
+      "free": 25.708060384870606,
+      "control": 38.44217255764998,
+      "difference": -12.734112172779376,
+      "relative_lift_pct": -33.12537072061317,
+      "ci95": [
+        -14.34689161506335,
+        -11.121332730495402
+      ],
+      "p_value": 7.3091770291206e-54,
+      "method": "Welch user-level",
+      "bootstrap_ci95": [
+        -14.393525428227749,
+        -11.197686282526503
+      ],
+      "bootstrap_relative_ci95": [
+        -36.480468655428375,
+        -29.798508948805093
+      ],
+      "n_free": 21098,
+      "n_control": 20902,
+      "role": "exploratory sensitivity/bonus"
+    },
+    {
+      "metric": "day_orders",
+      "unit": "orders/assigned user",
+      "free": 3.4539292823964356,
+      "control": 3.421299397186872,
+      "difference": 0.03262988520956345,
+      "relative_lift_pct": 0.9537278507806946,
+      "ci95": [
+        -0.02597754694935544,
+        0.09123731736848234
+      ],
+      "p_value": 0.2751700305902763,
+      "method": "Welch user-level",
+      "bootstrap_ci95": [
+        -0.02813833739363356,
+        0.0912003345533174
+      ],
+      "bootstrap_relative_ci95": [
+        -0.8127056387911582,
+        2.688007772252296
+      ],
+      "n_free": 21098,
+      "n_control": 20902,
+      "role": "exploratory sensitivity/bonus"
+    },
+    {
+      "metric": "day_cm",
+      "unit": "INR/assigned user",
+      "free": 336.54957241444686,
+      "control": 331.5372155965936,
+      "difference": 5.012356817853231,
+      "relative_lift_pct": 1.511853445723621,
+      "ci95": [
+        -1.068732739855517,
+        11.093446375561978
+      ],
+      "p_value": 0.10619852061643004,
+      "method": "Welch user-level",
+      "bootstrap_ci95": [
+        -1.1894727873493136,
+        11.137204968610105
+      ],
+      "bootstrap_relative_ci95": [
+        -0.3567876898311503,
+        3.3805812124581442
+      ],
+      "n_free": 21098,
+      "n_control": 20902,
+      "role": "exploratory sensitivity/bonus"
+    },
+    {
+      "metric": "total_orders",
+      "unit": "orders/assigned user",
+      "free": 4.200635131292065,
+      "control": 4.071428571428571,
+      "difference": 0.12920655986349416,
+      "relative_lift_pct": 3.173494452787584,
+      "ci95": [
+        0.06352837967175258,
+        0.19488474005523576
+      ],
+      "p_value": 0.00011548372926808859,
+      "method": "Welch user-level",
+      "bootstrap_ci95": [
+        0.063563131089141,
+        0.19520018674057474
+      ],
+      "bootstrap_relative_ci95": [
+        1.5497994401124788,
+        4.8432771058362505
+      ],
+      "n_free": 21098,
+      "n_control": 20902,
+      "role": "exploratory sensitivity/bonus"
+    },
+    {
+      "metric": "total_cm",
+      "unit": "INR/assigned user",
+      "free": 364.3706256043227,
+      "control": 371.8356554683762,
+      "difference": -7.46502986405352,
+      "relative_lift_pct": -2.0076153952074183,
+      "ci95": [
+        -13.77210549527846,
+        -1.1579542328285806
+      ],
+      "p_value": 0.020352544308028533,
+      "method": "Welch user-level",
+      "bootstrap_ci95": [
+        -13.839628264190937,
+        -1.1589384535078704
+      ],
+      "bootstrap_relative_ci95": [
+        -3.692649381475672,
+        -0.3142949780673599
+      ],
+      "n_free": 21098,
+      "n_control": 20902,
+      "role": "exploratory sensitivity/bonus"
+    },
+    {
+      "metric": "night_aov",
+      "unit": "INR/order",
+      "free": 475.53594071346964,
+      "control": 474.54272205460296,
+      "difference": 0.9932186588666809,
+      "relative_lift_pct": 0.20930015627811382,
+      "ci95": [
+        -4.206460892883363,
+        6.1928982106167245
+      ],
+      "p_value": 0.7081192214413168,
+      "method": "User-cluster ratio delta method; conditional order mix, p-value floored at 1e-300 for numerical underflow",
+      "bootstrap_ci95": [
+        -4.068967088197217,
+        6.102806468388356
+      ],
+      "holm_secondary_p": 0.7545589154427792,
+      "n_free": 21098,
+      "n_control": 20902,
+      "role": "secondary"
+    },
+    {
+      "metric": "night_variable_cm_per_order",
+      "unit": "INR/order",
+      "free": 37.25838391519614,
+      "control": 61.98528149238354,
+      "difference": -24.7268975771874,
+      "relative_lift_pct": -39.89156293534898,
+      "ci95": [
+        -25.868057996544614,
+        -23.585737157830188
+      ],
+      "p_value": 1e-300,
+      "method": "User-cluster ratio delta method; conditional order mix, p-value floored at 1e-300 for numerical underflow",
+      "bootstrap_ci95": [
+        -25.835816829951312,
+        -23.606140253608682
+      ],
+      "holm_secondary_p": 3e-300,
+      "n_free": 21098,
+      "n_control": 20902,
+      "role": "secondary"
+    }
+  ],
+  "weekly": [
+    {
+      "week": 1,
+      "frequency": {
+        "metric": "night_orders",
+        "unit": "orders/assigned user",
+        "free": 0.10839890036970329,
+        "control": 0.07937039517749497,
+        "difference": 0.029028505192208315,
+        "relative_lift_pct": 36.57346687929706,
+        "ci95": [
+          0.022236390904423992,
+          0.035820619479992634
+        ],
+        "p_value": 5.607615646672936e-17,
+        "method": "Welch user-level"
+      },
+      "variable_cm": {
+        "metric": "night_cm",
+        "unit": "INR/assigned user",
+        "free": 3.9701431130912885,
+        "control": 4.737848894842599,
+        "difference": -0.7677057817513102,
+        "relative_lift_pct": -16.20367805708196,
+        "ci95": [
+          -1.2036744138153654,
+          -0.331737149687255
+        ],
+        "p_value": 0.000558155966074141,
+        "method": "Welch user-level"
+      },
+      "conversion": {
+        "free_pct": 8.574272442885581,
+        "control_pct": 6.6118074825375555,
+        "difference_pp": 1.962464960348026,
+        "ci95_pp": [
+          1.4564217402210093,
+          2.4691526793374687
+        ],
+        "p_value": 3.212146715632057e-14
+      }
+    },
+    {
+      "week": 2,
+      "frequency": {
+        "metric": "night_orders",
+        "unit": "orders/assigned user",
+        "free": 0.10034126457484122,
+        "control": 0.07889197206008994,
+        "difference": 0.021449292514751278,
+        "relative_lift_pct": 27.188181451990978,
+        "ci95": [
+          0.014908988922082637,
+          0.02798959610741992
+        ],
+        "p_value": 1.307087471580762e-10,
+        "method": "Welch user-level"
+      },
+      "variable_cm": {
+        "metric": "night_cm",
+        "unit": "INR/assigned user",
+        "free": 3.8356488766707746,
+        "control": 5.012359276624247,
+        "difference": -1.1767103999534725,
+        "relative_lift_pct": -23.476178282774065,
+        "ci95": [
+          -1.6138265804579657,
+          -0.7395942194489793
+        ],
+        "p_value": 1.3244899298199809e-07,
+        "method": "Welch user-level"
+      },
+      "conversion": {
+        "free_pct": 8.142951938572377,
+        "control_pct": 6.745765955410965,
+        "difference_pp": 1.3971859831614113,
+        "ci95_pp": [
+          0.8954068695745009,
+          1.8994009774186484
+        ],
+        "p_value": 4.95056699992797e-08
+      }
+    },
+    {
+      "week": 3,
+      "frequency": {
+        "metric": "night_orders",
+        "unit": "orders/assigned user",
+        "free": 0.09536448952507347,
+        "control": 0.08511147258635537,
+        "difference": 0.010253016938718093,
+        "relative_lift_pct": 12.046574483028971,
+        "ci95": [
+          0.0036518416095295504,
+          0.016854192267906635
+        ],
+        "p_value": 0.002333477508851661,
+        "method": "Welch user-level"
+      },
+      "variable_cm": {
+        "metric": "night_cm",
+        "unit": "INR/assigned user",
+        "free": 3.5068297658545835,
+        "control": 5.262360156922783,
+        "difference": -1.7555303910681999,
+        "relative_lift_pct": -33.36013383194136,
+        "ci95": [
+          -2.186009566941499,
+          -1.3250512151949008
+        ],
+        "p_value": 1.350702307112246e-15,
+        "method": "Welch user-level"
+      },
+      "conversion": {
+        "free_pct": 7.668973362404019,
+        "control_pct": 7.0854463687685385,
+        "difference_pp": 0.5835269936354803,
+        "ci95_pp": [
+          0.08345901675123421,
+          1.08369088951294
+        ],
+        "p_value": 0.022182662264819283
+      }
+    },
+    {
+      "week": 4,
+      "frequency": {
+        "metric": "night_orders",
+        "unit": "orders/assigned user",
+        "free": 0.09043511233292255,
+        "control": 0.07903549899531145,
+        "difference": 0.011399613337611095,
+        "relative_lift_pct": 14.423409078858773,
+        "ci95": [
+          0.005113977438739534,
+          0.017685249236482656
+        ],
+        "p_value": 0.0003788447504040773,
+        "method": "Welch user-level"
+      },
+      "variable_cm": {
+        "metric": "night_cm",
+        "unit": "INR/assigned user",
+        "free": 3.3681169684330268,
+        "control": 4.867079552195962,
+        "difference": -1.4989625837629355,
+        "relative_lift_pct": -30.797988150545496,
+        "ci95": [
+          -1.9162021168049943,
+          -1.0817230507208766
+        ],
+        "p_value": 1.93176733461064e-12,
+        "method": "Welch user-level"
+      },
+      "conversion": {
+        "free_pct": 7.484121717698359,
+        "control_pct": 6.745765955410965,
+        "difference_pp": 0.7383557622873946,
+        "ci95_pp": [
+          0.246629882326946,
+          1.2302668464080018
+        ],
+        "p_value": 0.0032534651994551218
+      }
+    },
+    {
+      "week": 5,
+      "frequency": {
+        "metric": "night_orders",
+        "unit": "orders/assigned user",
+        "free": 0.08830220874016495,
+        "control": 0.08013587216534303,
+        "difference": 0.008166336574821922,
+        "relative_lift_pct": 10.190612960413592,
+        "ci95": [
+          0.001853485489126918,
+          0.014479187660516927
+        ],
+        "p_value": 0.011232530703895932,
+        "method": "Welch user-level"
+      },
+      "variable_cm": {
+        "metric": "night_cm",
+        "unit": "INR/assigned user",
+        "free": 3.3136807280310925,
+        "control": 4.964056501770165,
+        "difference": -1.6503757737390727,
+        "relative_lift_pct": -33.246514683113595,
+        "ci95": [
+          -2.0764220266273714,
+          -1.2243295208507743
+        ],
+        "p_value": 3.204064940478575e-14,
+        "method": "Welch user-level"
+      },
+      "conversion": {
+        "free_pct": 7.313489430277752,
+        "control_pct": 6.784039804803369,
+        "difference_pp": 0.5294496254743832,
+        "ci95_pp": [
+          0.03975364487849645,
+          1.019238598691694
+        ],
+        "p_value": 0.03406393790569969
+      }
+    },
+    {
+      "week": 6,
+      "frequency": {
+        "metric": "night_orders",
+        "unit": "orders/assigned user",
+        "free": 0.09166745663096028,
+        "control": 0.08147545689407712,
+        "difference": 0.010191999736883159,
+        "relative_lift_pct": 12.509288226678317,
+        "ci95": [
+          0.0038111110114219587,
+          0.016572888462344358
+        ],
+        "p_value": 0.0017452125101610927,
+        "method": "Welch user-level"
+      },
+      "variable_cm": {
+        "metric": "night_cm",
+        "unit": "INR/assigned user",
+        "free": 3.4702731917717324,
+        "control": 5.0971607214620605,
+        "difference": -1.626887529690328,
+        "relative_lift_pct": -31.917524649363504,
+        "ci95": [
+          -2.0578024922064704,
+          -1.1959725671741857
+        ],
+        "p_value": 1.3895711541037664e-13,
+        "method": "Welch user-level"
+      },
+      "conversion": {
+        "free_pct": 7.540999146838563,
+        "control_pct": 6.8892928906324755,
+        "difference_pp": 0.6517062562060874,
+        "ci95_pp": [
+          0.15675794241644,
+          1.1467919343303399
+        ],
+        "p_value": 0.009859856068758778
+      }
+    },
+    {
+      "week": 7,
+      "frequency": {
+        "metric": "night_orders",
+        "unit": "orders/assigned user",
+        "free": 0.08797042373684709,
+        "control": 0.08185819538800115,
+        "difference": 0.006112228348845936,
+        "relative_lift_pct": 7.46684961704136,
+        "ci95": [
+          -0.0003056591735320479,
+          0.012530115871223919
+        ],
+        "p_value": 0.0619543304070757,
+        "method": "Welch user-level"
+      },
+      "variable_cm": {
+        "metric": "night_cm",
+        "unit": "INR/assigned user",
+        "free": 3.2176384112238123,
+        "control": 5.0490213759448865,
+        "difference": -1.8313829647210742,
+        "relative_lift_pct": -36.27203824975577,
+        "ci95": [
+          -2.2546772648038482,
+          -1.4080886646383
+        ],
+        "p_value": 2.3283992953510334e-17,
+        "method": "Welch user-level"
+      },
+      "conversion": {
+        "free_pct": 7.190255000473979,
+        "control_pct": 6.7696871112812165,
+        "difference_pp": 0.42056788919276195,
+        "ci95_pp": [
+          -0.06695681929820901,
+          0.9081379725293857
+        ],
+        "p_value": 0.09080769731092009
+      }
+    },
+    {
+      "week": 8,
+      "frequency": {
+        "metric": "night_orders",
+        "unit": "orders/assigned user",
+        "free": 0.08422599298511707,
+        "control": 0.08425031097502632,
+        "difference": -2.4317989909247717e-05,
+        "relative_lift_pct": -0.02886397643856453,
+        "ci95": [
+          -0.0063167418095277025,
+          0.006268105829709207
+        ],
+        "p_value": 0.9939562896733345,
+        "method": "Welch user-level"
+      },
+      "variable_cm": {
+        "metric": "night_cm",
+        "unit": "INR/assigned user",
+        "free": 3.138722134799507,
+        "control": 5.308553392019903,
+        "difference": -2.1698312572203955,
+        "relative_lift_pct": -40.87424759600611,
+        "ci95": [
+          -2.594915295311932,
+          -1.7447472191288589
+        ],
+        "p_value": 1.547367182104264e-23,
+        "method": "Welch user-level"
+      },
+      "conversion": {
+        "free_pct": 6.924826997819698,
+        "control_pct": 7.166778298727394,
+        "difference_pp": -0.24195130090769595,
+        "ci95_pp": [
+          -0.7318116938099569,
+          0.24764002558862247
+        ],
+        "p_value": 0.3326448829435307
+      }
+    }
+  ],
+  "novelty": {
+    "metric": "late_minus_early_treatment_effect",
+    "unit": "orders/assigned user/week",
+    "free": -0.01827187411129017,
+    "control": 0.003923069562721271,
+    "difference": -0.02219494367401144,
+    "relative_lift_pct": null,
+    "ci95": [
+      -0.027894445871286404,
+      -0.016495441476736473
+    ],
+    "p_value": 2.347921843834108e-14,
+    "method": "Welch user-level",
+    "note": "Difference in weekly treatment effects (weeks 7\u20138 minus weeks 1\u20132); paired within user, then independent arms; late vs early preselected, not proof of durability beyond eight weeks."
+  },
+  "city_exploratory": [
+    {
+      "city": "Bengaluru",
+      "n_free": 7255,
+      "n_control": 7119,
+      "frequency": {
+        "metric": "night_orders",
+        "unit": "orders/assigned user",
+        "free": 0.7359062715368712,
+        "control": 0.6645596291613991,
+        "difference": 0.07134664237547206,
+        "relative_lift_pct": 10.735927860304063,
+        "ci95": [
+          0.020794224961134776,
+          0.12189905978980933
+        ],
+        "p_value": 0.005675006976060513,
+        "method": "Welch user-level"
+      },
+      "variable_cm": {
+        "metric": "night_cm",
+        "unit": "INR/assigned user",
+        "free": 28.237533756030324,
+        "control": 41.09017696305662,
+        "difference": -12.852643207026297,
+        "relative_lift_pct": -31.279113785715396,
+        "ci95": [
+          -15.725309290561022,
+          -9.979977123491572
+        ],
+        "p_value": 2.0036750618963757e-18,
+        "method": "Welch user-level"
+      }
+    },
+    {
+      "city": "Gurugram",
+      "n_free": 3729,
+      "n_control": 3798,
+      "frequency": {
+        "metric": "night_orders",
+        "unit": "orders/assigned user",
+        "free": 0.7653526414588362,
+        "control": 0.6279620853080569,
+        "difference": 0.13739055615077933,
+        "relative_lift_pct": 21.878797998350528,
+        "ci95": [
+          0.0665058430579773,
+          0.20827526924358136
+        ],
+        "p_value": 0.00014618003468830246,
+        "method": "Welch user-level"
+      },
+      "variable_cm": {
+        "metric": "night_cm",
+        "unit": "INR/assigned user",
+        "free": 27.929187449718423,
+        "control": 38.35495213270143,
+        "difference": -10.425764682983004,
+        "relative_lift_pct": -27.182317023657554,
+        "ci95": [
+          -14.381125797841843,
+          -6.470403568124165
+        ],
+        "p_value": 2.4421851705462676e-07,
+        "method": "Welch user-level"
+      }
+    },
+    {
+      "city": "Hyderabad",
+      "n_free": 3727,
+      "n_control": 3731,
+      "frequency": {
+        "metric": "night_orders",
+        "unit": "orders/assigned user",
+        "free": 0.7123691977461766,
+        "control": 0.644867327794157,
+        "difference": 0.06750186995201957,
+        "relative_lift_pct": 10.467559301370954,
+        "ci95": [
+          -0.0016627024797418316,
+          0.13666644238378095
+        ],
+        "p_value": 0.05576614786711855,
+        "method": "Welch user-level"
+      },
+      "variable_cm": {
+        "metric": "night_cm",
+        "unit": "INR/assigned user",
+        "free": 26.57841792326268,
+        "control": 40.80569874028411,
+        "difference": -14.227280817021427,
+        "relative_lift_pct": -34.86591641911036,
+        "ci95": [
+          -18.236399701353513,
+          -10.218161932689341
+        ],
+        "p_value": 3.807932588041817e-12,
+        "method": "Welch user-level"
+      }
+    },
+    {
+      "city": "Mumbai",
+      "n_free": 6387,
+      "n_control": 6254,
+      "frequency": {
+        "metric": "night_orders",
+        "unit": "orders/assigned user",
+        "free": 0.7681227493345859,
+        "control": 0.6503038055644388,
+        "difference": 0.11781894377014712,
+        "relative_lift_pct": 18.117523342476026,
+        "ci95": [
+          0.0636189798585538,
+          0.17201890768174044
+        ],
+        "p_value": 2.0505058669062275e-05,
+        "method": "Welch user-level"
+      },
+      "variable_cm": {
+        "metric": "night_cm",
+        "unit": "INR/assigned user",
+        "free": 28.009952904336934,
+        "control": 40.27484013431404,
+        "difference": -12.264887229977106,
+        "relative_lift_pct": -30.45297557749326,
+        "ci95": [
+          -15.312154431053147,
+          -9.217620028901065
+        ],
+        "p_value": 3.3062213924525793e-15,
+        "method": "Welch user-level"
+      }
+    }
+  ],
+  "daytime_cohort": [
+    {
+      "cohort": "no_night_order",
+      "users": 33032,
+      "pre_day_orders_per_user_week": 0.4248910147735529,
+      "post_day_orders_per_user_week": 0.4296629026398644,
+      "day_change_per_user_week": 0.0047718878663114556
+    },
+    {
+      "cohort": "night_buyer",
+      "users": 8968,
+      "pre_day_orders_per_user_week": 0.4317434210526316,
+      "post_day_orders_per_user_week": 0.42988960749330957,
+      "day_change_per_user_week": -0.001853813559322034
+    }
+  ],
+  "buyer_intensity": [
+    {
+      "experiment_group": "control",
+      "night_buyers": 4426,
+      "orders_per_night_buyer": 3.070266606416629
+    },
+    {
+      "experiment_group": "free_delivery",
+      "night_buyers": 4542,
+      "orders_per_night_buyer": 3.468516072214883
+    }
+  ],
+  "policy_scenario": {
+    "variable_cm_difference_scaled_to_current_free_users": -263247.9042148694,
+    "incremental_orders_scaled_to_current_free_users": 2037.574681848628,
+    "variable_cm_difference_per_incremental_order": -129.19668984894966,
+    "note": "Point-estimate scaling, not realized incremental cash loss or a measured post-waiver switch; assumes stable effects, no interference or transition effects."
+  },
+  "bootstrap": {
+    "seed": 20261221,
+    "replicates": 5000,
+    "method": "within-arm whole-user resamples, percentile intervals; Welch tests for means, ratio delta tests for ratio, Newcombe for conversion"
+  },
+  "notes": "Absolute differences free minus control. Relative lifts with negative baselines not interpreted as improvement. Weekly CIs pointwise; no simultaneous bands. Frequency primary, variable CM/user guardrail, secondary Holm family as marked. Daytime and total outcomes exploratory."
+}

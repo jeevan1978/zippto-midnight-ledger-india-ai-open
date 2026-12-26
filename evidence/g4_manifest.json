@@ -1,0 +1,21 @@
+{
+  "code_sha256": {
+    "src/g4.py": "1b88172d1ca0adb8c8d90c354b5ded701a1fd603848a9660485d188085f58254",
+    "src/g4_inference.py": "ac204b0c1c1d6fff5f31f3840fac499318d347482d10bf0a0c46e1dbc2bb57a9",
+    "src/g4_forecast.py": "f6ce19d4655f3eb4ffa7c8c86b3373ac64dc105218f7893047b04e9bc93e0240",
+    "src/g4_independent.py": "86eca143e7b4acc82153486ffca38d1b5d9c76d57716c05d8213a61f51f91d21",
+    "sql/g4/daily_demand.sql": "01196a752b030b588e82d43b635f83ec56ae74d42ae4e8b574d370ef5d3c7631",
+    "sql/g4/late_paid_diagnostic.sql": "f36e5915a06251f0e4893510362e837e126cf4d491d77d7eb162d0efecf19406",
+    "sql/g4/user_metrics.sql": "ffbee9d85eababd9756cf379f9bcfa6c131e7999f1356a23ff74233eb25d5819",
+    "sql/g4/user_week.sql": "71c40ee65754fdd998bf5e7f8dd542399ddc24f3d1f55dbbdb816364a8779529"
+  },
+  "evidence_sha256": {
+    "g4_balance.json": "3b2dfe7ffc1da3a957c5f27aaa8057cea63560a0c2dd2ba32dae94e4fe1544c2",
+    "g4_cost_accounting.json": "9e46dd0a18964e670d1737916570bbcf267c3640662a199e07a7060c4b7af79b",
+    "g4_experiment.json": "741630dd7253b627e2f801f91febe3a59457d14e176a69d3b4a06ab9d6a02304",
+    "g4_forecast.json": "26133bc58194126dc708f74a0c5f74a6b9ef25b649874abf47e64389ebf6aa36",
+    "g4_reconciliation.json": "7f39f326cf05443b61cc934fecbe0cec7121a924ff9e35b6ed02c9016f43caba"
+  },
+  "g3_manifest_sha256": "5469c6e0ecfc52b6fa1f9cb502d121f5291073bc21d3266eb9ecdcaef9d10fd3",
+  "status": "PASS"
+}

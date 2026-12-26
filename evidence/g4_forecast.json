@@ -1,0 +1,1922 @@
+{
+  "status": "PASS",
+  "selection_metric": "city-day WAPE; lower is better",
+  "selected_model": "weekday_trend",
+  "validation_folds": [
+    {
+      "train_days": 28,
+      "validation_days": 7
+    },
+    {
+      "train_days": 35,
+      "validation_days": 7
+    }
+  ],
+  "validation": {
+    "seasonal_naive": {
+      "city_day_mae": 11.482142857142858,
+      "city_day_wape_pct": 8.961672473867596,
+      "total_day_mae": 20.071428571428573,
+      "total_day_wape_pct": 3.916376306620209
+    },
+    "weekday_trend": {
+      "city_day_mae": 10.262244897959176,
+      "city_day_wape_pct": 8.009556993529113,
+      "total_day_mae": 24.993877551020386,
+      "total_day_wape_pct": 4.876854156296661
+    }
+  },
+  "untouched_holdout": {
+    "train_through": "2026-11-08",
+    "test": "2026-11-09 to 2026-11-22",
+    "scores": {
+      "seasonal_naive": {
+        "city_day_mae": 9.660714285714286,
+        "city_day_wape_pct": 7.614356087262491,
+        "total_day_mae": 19.357142857142858,
+        "total_day_wape_pct": 3.8142153413089375
+      },
+      "weekday_trend": {
+        "city_day_mae": 10.696890184645271,
+        "city_day_wape_pct": 8.43104645095194,
+        "total_day_mae": 23.596209912536356,
+        "total_day_wape_pct": 4.6494994901549465
+      }
+    }
+  },
+  "refit_days": 56,
+  "forecast_dates": "2026-11-23 to 2026-12-20",
+  "forecast_weekly": [
+    {
+      "week": 1,
+      "week_start": "2026-11-23",
+      "week_end": "2026-11-29",
+      "city": "Bengaluru",
+      "point_orders": 1147.5357142857147,
+      "scenario_p05": 1110.4261904761909,
+      "scenario_p95": 1192.5976190476192
+    },
+    {
+      "week": 1,
+      "week_start": "2026-11-23",
+      "week_end": "2026-11-29",
+      "city": "Gurugram",
+      "point_orders": 633.0714285714294,
+      "scenario_p05": 597.6976190476205,
+      "scenario_p95": 660.4309523809529
+    },
+    {
+      "week": 1,
+      "week_start": "2026-11-23",
+      "week_end": "2026-11-29",
+      "city": "Hyderabad",
+      "point_orders": 579.6428571428579,
+      "scenario_p05": 558.5738095238102,
+      "scenario_p95": 598.6547619047624
+    },
+    {
+      "week": 1,
+      "week_start": "2026-11-23",
+      "week_end": "2026-11-29",
+      "city": "Mumbai",
+      "point_orders": 1075.3928571428582,
+      "scenario_p05": 1037.551190476192,
+      "scenario_p95": 1130.651190476192
+    },
+    {
+      "week": 1,
+      "week_start": "2026-11-23",
+      "week_end": "2026-11-29",
+      "city": "All",
+      "point_orders": 3435.64285714286,
+      "scenario_p05": 3357.7630952381005,
+      "scenario_p95": 3525.663095238098
+    },
+    {
+      "week": 2,
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "city": "Bengaluru",
+      "point_orders": 1122.8214285714294,
+      "scenario_p05": 1085.7119047619053,
+      "scenario_p95": 1167.8833333333337
+    },
+    {
+      "week": 2,
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "city": "Gurugram",
+      "point_orders": 628.2261904761913,
+      "scenario_p05": 592.8523809523825,
+      "scenario_p95": 655.5857142857149
+    },
+    {
+      "week": 2,
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "city": "Hyderabad",
+      "point_orders": 567.8690476190485,
+      "scenario_p05": 546.8000000000006,
+      "scenario_p95": 586.880952380953
+    },
+    {
+      "week": 2,
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "city": "Mumbai",
+      "point_orders": 1065.1190476190488,
+      "scenario_p05": 1027.2773809523828,
+      "scenario_p95": 1120.3773809523823
+    },
+    {
+      "week": 2,
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "city": "All",
+      "point_orders": 3384.0357142857183,
+      "scenario_p05": 3306.1559523809583,
+      "scenario_p95": 3474.0559523809557
+    },
+    {
+      "week": 3,
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "city": "Bengaluru",
+      "point_orders": 1098.1071428571436,
+      "scenario_p05": 1060.9976190476198,
+      "scenario_p95": 1143.1690476190481
+    },
+    {
+      "week": 3,
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "city": "Gurugram",
+      "point_orders": 623.3809523809534,
+      "scenario_p05": 588.0071428571446,
+      "scenario_p95": 650.7404761904769
+    },
+    {
+      "week": 3,
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "city": "Hyderabad",
+      "point_orders": 556.095238095239,
+      "scenario_p05": 535.0261904761912,
+      "scenario_p95": 575.1071428571435
+    },
+    {
+      "week": 3,
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "city": "Mumbai",
+      "point_orders": 1054.8452380952394,
+      "scenario_p05": 1017.0035714285732,
+      "scenario_p95": 1110.1035714285729
+    },
+    {
+      "week": 3,
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "city": "All",
+      "point_orders": 3332.428571428575,
+      "scenario_p05": 3254.5488095238156,
+      "scenario_p95": 3422.448809523813
+    },
+    {
+      "week": 4,
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "city": "Bengaluru",
+      "point_orders": 1073.392857142858,
+      "scenario_p05": 1036.283333333334,
+      "scenario_p95": 1118.4547619047626
+    },
+    {
+      "week": 4,
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "city": "Gurugram",
+      "point_orders": 618.5357142857155,
+      "scenario_p05": 583.1619047619066,
+      "scenario_p95": 645.8952380952389
+    },
+    {
+      "week": 4,
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "city": "Hyderabad",
+      "point_orders": 544.3214285714296,
+      "scenario_p05": 523.2523809523818,
+      "scenario_p95": 563.333333333334
+    },
+    {
+      "week": 4,
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "city": "Mumbai",
+      "point_orders": 1044.57142857143,
+      "scenario_p05": 1006.7297619047639,
+      "scenario_p95": 1099.8297619047635
+    },
+    {
+      "week": 4,
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "city": "All",
+      "point_orders": 3280.821428571433,
+      "scenario_p05": 3202.9416666666734,
+      "scenario_p95": 3370.8416666666703
+    }
+  ],
+  "forecast_daily": [
+    {
+      "date": "2026-11-23",
+      "city": "Bengaluru",
+      "point_orders": 161.11224489795927
+    },
+    {
+      "date": "2026-11-23",
+      "city": "Gurugram",
+      "point_orders": 86.88520408163276
+    },
+    {
+      "date": "2026-11-23",
+      "city": "Hyderabad",
+      "point_orders": 84.1811224489797
+    },
+    {
+      "date": "2026-11-23",
+      "city": "Mumbai",
+      "point_orders": 151.39540816326547
+    },
+    {
+      "date": "2026-11-24",
+      "city": "Bengaluru",
+      "point_orders": 165.61224489795921
+    },
+    {
+      "date": "2026-11-24",
+      "city": "Gurugram",
+      "point_orders": 90.26020408163274
+    },
+    {
+      "date": "2026-11-24",
+      "city": "Hyderabad",
+      "point_orders": 76.68112244897969
+    },
+    {
+      "date": "2026-11-24",
+      "city": "Mumbai",
+      "point_orders": 164.27040816326544
+    },
+    {
+      "date": "2026-11-25",
+      "city": "Bengaluru",
+      "point_orders": 167.98724489795921
+    },
+    {
+      "date": "2026-11-25",
+      "city": "Gurugram",
+      "point_orders": 91.26020408163275
+    },
+    {
+      "date": "2026-11-25",
+      "city": "Hyderabad",
+      "point_orders": 94.93112244897969
+    },
+    {
+      "date": "2026-11-25",
+      "city": "Mumbai",
+      "point_orders": 151.14540816326544
+    },
+    {
+      "date": "2026-11-26",
+      "city": "Bengaluru",
+      "point_orders": 153.86224489795921
+    },
+    {
+      "date": "2026-11-26",
+      "city": "Gurugram",
+      "point_orders": 90.63520408163275
+    },
+    {
+      "date": "2026-11-26",
+      "city": "Hyderabad",
+      "point_orders": 82.80612244897969
+    },
+    {
+      "date": "2026-11-26",
+      "city": "Mumbai",
+      "point_orders": 149.02040816326544
+    },
+    {
+      "date": "2026-11-27",
+      "city": "Bengaluru",
+      "point_orders": 163.86224489795924
+    },
+    {
+      "date": "2026-11-27",
+      "city": "Gurugram",
+      "point_orders": 93.51020408163276
+    },
+    {
+      "date": "2026-11-27",
+      "city": "Hyderabad",
+      "point_orders": 79.3061224489797
+    },
+    {
+      "date": "2026-11-27",
+      "city": "Mumbai",
+      "point_orders": 156.39540816326547
+    },
+    {
+      "date": "2026-11-28",
+      "city": "Bengaluru",
+      "point_orders": 167.36224489795924
+    },
+    {
+      "date": "2026-11-28",
+      "city": "Gurugram",
+      "point_orders": 90.76020408163276
+    },
+    {
+      "date": "2026-11-28",
+      "city": "Hyderabad",
+      "point_orders": 78.4311224489797
+    },
+    {
+      "date": "2026-11-28",
+      "city": "Mumbai",
+      "point_orders": 151.02040816326547
+    },
+    {
+      "date": "2026-11-29",
+      "city": "Bengaluru",
+      "point_orders": 167.73724489795927
+    },
+    {
+      "date": "2026-11-29",
+      "city": "Gurugram",
+      "point_orders": 89.76020408163276
+    },
+    {
+      "date": "2026-11-29",
+      "city": "Hyderabad",
+      "point_orders": 83.3061224489797
+    },
+    {
+      "date": "2026-11-29",
+      "city": "Mumbai",
+      "point_orders": 152.14540816326547
+    },
+    {
+      "date": "2026-11-30",
+      "city": "Bengaluru",
+      "point_orders": 157.58163265306135
+    },
+    {
+      "date": "2026-11-30",
+      "city": "Gurugram",
+      "point_orders": 86.1930272108845
+    },
+    {
+      "date": "2026-11-30",
+      "city": "Hyderabad",
+      "point_orders": 82.49914965986407
+    },
+    {
+      "date": "2026-11-30",
+      "city": "Mumbai",
+      "point_orders": 149.92772108843556
+    },
+    {
+      "date": "2026-12-01",
+      "city": "Bengaluru",
+      "point_orders": 162.08163265306126
+    },
+    {
+      "date": "2026-12-01",
+      "city": "Gurugram",
+      "point_orders": 89.56802721088445
+    },
+    {
+      "date": "2026-12-01",
+      "city": "Hyderabad",
+      "point_orders": 74.99914965986405
+    },
+    {
+      "date": "2026-12-01",
+      "city": "Mumbai",
+      "point_orders": 162.80272108843553
+    },
+    {
+      "date": "2026-12-02",
+      "city": "Bengaluru",
+      "point_orders": 164.4566326530613
+    },
+    {
+      "date": "2026-12-02",
+      "city": "Gurugram",
+      "point_orders": 90.56802721088447
+    },
+    {
+      "date": "2026-12-02",
+      "city": "Hyderabad",
+      "point_orders": 93.24914965986406
+    },
+    {
+      "date": "2026-12-02",
+      "city": "Mumbai",
+      "point_orders": 149.67772108843553
+    },
+    {
+      "date": "2026-12-03",
+      "city": "Bengaluru",
+      "point_orders": 150.3316326530613
+    },
+    {
+      "date": "2026-12-03",
+      "city": "Gurugram",
+      "point_orders": 89.94302721088447
+    },
+    {
+      "date": "2026-12-03",
+      "city": "Hyderabad",
+      "point_orders": 81.12414965986406
+    },
+    {
+      "date": "2026-12-03",
+      "city": "Mumbai",
+      "point_orders": 147.55272108843553
+    },
+    {
+      "date": "2026-12-04",
+      "city": "Bengaluru",
+      "point_orders": 160.3316326530613
+    },
+    {
+      "date": "2026-12-04",
+      "city": "Gurugram",
+      "point_orders": 92.81802721088448
+    },
+    {
+      "date": "2026-12-04",
+      "city": "Hyderabad",
+      "point_orders": 77.62414965986407
+    },
+    {
+      "date": "2026-12-04",
+      "city": "Mumbai",
+      "point_orders": 154.92772108843556
+    },
+    {
+      "date": "2026-12-05",
+      "city": "Bengaluru",
+      "point_orders": 163.83163265306132
+    },
+    {
+      "date": "2026-12-05",
+      "city": "Gurugram",
+      "point_orders": 90.06802721088448
+    },
+    {
+      "date": "2026-12-05",
+      "city": "Hyderabad",
+      "point_orders": 76.74914965986407
+    },
+    {
+      "date": "2026-12-05",
+      "city": "Mumbai",
+      "point_orders": 149.55272108843556
+    },
+    {
+      "date": "2026-12-06",
+      "city": "Bengaluru",
+      "point_orders": 164.20663265306132
+    },
+    {
+      "date": "2026-12-06",
+      "city": "Gurugram",
+      "point_orders": 89.06802721088448
+    },
+    {
+      "date": "2026-12-06",
+      "city": "Hyderabad",
+      "point_orders": 81.62414965986407
+    },
+    {
+      "date": "2026-12-06",
+      "city": "Mumbai",
+      "point_orders": 150.67772108843556
+    },
+    {
+      "date": "2026-12-07",
+      "city": "Bengaluru",
+      "point_orders": 154.0510204081634
+    },
+    {
+      "date": "2026-12-07",
+      "city": "Gurugram",
+      "point_orders": 85.50085034013621
+    },
+    {
+      "date": "2026-12-07",
+      "city": "Hyderabad",
+      "point_orders": 80.81717687074844
+    },
+    {
+      "date": "2026-12-07",
+      "city": "Mumbai",
+      "point_orders": 148.46003401360565
+    },
+    {
+      "date": "2026-12-08",
+      "city": "Bengaluru",
+      "point_orders": 158.55102040816334
+    },
+    {
+      "date": "2026-12-08",
+      "city": "Gurugram",
+      "point_orders": 88.87585034013618
+    },
+    {
+      "date": "2026-12-08",
+      "city": "Hyderabad",
+      "point_orders": 73.31717687074841
+    },
+    {
+      "date": "2026-12-08",
+      "city": "Mumbai",
+      "point_orders": 161.33503401360562
+    },
+    {
+      "date": "2026-12-09",
+      "city": "Bengaluru",
+      "point_orders": 160.92602040816334
+    },
+    {
+      "date": "2026-12-09",
+      "city": "Gurugram",
+      "point_orders": 89.87585034013618
+    },
+    {
+      "date": "2026-12-09",
+      "city": "Hyderabad",
+      "point_orders": 91.56717687074843
+    },
+    {
+      "date": "2026-12-09",
+      "city": "Mumbai",
+      "point_orders": 148.21003401360562
+    },
+    {
+      "date": "2026-12-10",
+      "city": "Bengaluru",
+      "point_orders": 146.80102040816334
+    },
+    {
+      "date": "2026-12-10",
+      "city": "Gurugram",
+      "point_orders": 89.25085034013618
+    },
+    {
+      "date": "2026-12-10",
+      "city": "Hyderabad",
+      "point_orders": 79.44217687074843
+    },
+    {
+      "date": "2026-12-10",
+      "city": "Mumbai",
+      "point_orders": 146.08503401360562
+    },
+    {
+      "date": "2026-12-11",
+      "city": "Bengaluru",
+      "point_orders": 156.80102040816337
+    },
+    {
+      "date": "2026-12-11",
+      "city": "Gurugram",
+      "point_orders": 92.1258503401362
+    },
+    {
+      "date": "2026-12-11",
+      "city": "Hyderabad",
+      "point_orders": 75.94217687074844
+    },
+    {
+      "date": "2026-12-11",
+      "city": "Mumbai",
+      "point_orders": 153.46003401360565
+    },
+    {
+      "date": "2026-12-12",
+      "city": "Bengaluru",
+      "point_orders": 160.30102040816337
+    },
+    {
+      "date": "2026-12-12",
+      "city": "Gurugram",
+      "point_orders": 89.3758503401362
+    },
+    {
+      "date": "2026-12-12",
+      "city": "Hyderabad",
+      "point_orders": 75.06717687074844
+    },
+    {
+      "date": "2026-12-12",
+      "city": "Mumbai",
+      "point_orders": 148.08503401360565
+    },
+    {
+      "date": "2026-12-13",
+      "city": "Bengaluru",
+      "point_orders": 160.6760204081634
+    },
+    {
+      "date": "2026-12-13",
+      "city": "Gurugram",
+      "point_orders": 88.3758503401362
+    },
+    {
+      "date": "2026-12-13",
+      "city": "Hyderabad",
+      "point_orders": 79.94217687074844
+    },
+    {
+      "date": "2026-12-13",
+      "city": "Mumbai",
+      "point_orders": 149.21003401360565
+    },
+    {
+      "date": "2026-12-14",
+      "city": "Bengaluru",
+      "point_orders": 150.52040816326544
+    },
+    {
+      "date": "2026-12-14",
+      "city": "Gurugram",
+      "point_orders": 84.80867346938793
+    },
+    {
+      "date": "2026-12-14",
+      "city": "Hyderabad",
+      "point_orders": 79.13520408163279
+    },
+    {
+      "date": "2026-12-14",
+      "city": "Mumbai",
+      "point_orders": 146.99234693877574
+    },
+    {
+      "date": "2026-12-15",
+      "city": "Bengaluru",
+      "point_orders": 155.0204081632654
+    },
+    {
+      "date": "2026-12-15",
+      "city": "Gurugram",
+      "point_orders": 88.1836734693879
+    },
+    {
+      "date": "2026-12-15",
+      "city": "Hyderabad",
+      "point_orders": 71.63520408163278
+    },
+    {
+      "date": "2026-12-15",
+      "city": "Mumbai",
+      "point_orders": 159.8673469387757
+    },
+    {
+      "date": "2026-12-16",
+      "city": "Bengaluru",
+      "point_orders": 157.39540816326542
+    },
+    {
+      "date": "2026-12-16",
+      "city": "Gurugram",
+      "point_orders": 89.18367346938791
+    },
+    {
+      "date": "2026-12-16",
+      "city": "Hyderabad",
+      "point_orders": 89.88520408163279
+    },
+    {
+      "date": "2026-12-16",
+      "city": "Mumbai",
+      "point_orders": 146.7423469387757
+    },
+    {
+      "date": "2026-12-17",
+      "city": "Bengaluru",
+      "point_orders": 143.2704081632654
+    },
+    {
+      "date": "2026-12-17",
+      "city": "Gurugram",
+      "point_orders": 88.55867346938791
+    },
+    {
+      "date": "2026-12-17",
+      "city": "Hyderabad",
+      "point_orders": 77.76020408163279
+    },
+    {
+      "date": "2026-12-17",
+      "city": "Mumbai",
+      "point_orders": 144.6173469387757
+    },
+    {
+      "date": "2026-12-18",
+      "city": "Bengaluru",
+      "point_orders": 153.27040816326542
+    },
+    {
+      "date": "2026-12-18",
+      "city": "Gurugram",
+      "point_orders": 91.43367346938791
+    },
+    {
+      "date": "2026-12-18",
+      "city": "Hyderabad",
+      "point_orders": 74.2602040816328
+    },
+    {
+      "date": "2026-12-18",
+      "city": "Mumbai",
+      "point_orders": 151.99234693877574
+    },
+    {
+      "date": "2026-12-19",
+      "city": "Bengaluru",
+      "point_orders": 156.77040816326544
+    },
+    {
+      "date": "2026-12-19",
+      "city": "Gurugram",
+      "point_orders": 88.68367346938791
+    },
+    {
+      "date": "2026-12-19",
+      "city": "Hyderabad",
+      "point_orders": 73.3852040816328
+    },
+    {
+      "date": "2026-12-19",
+      "city": "Mumbai",
+      "point_orders": 146.61734693877574
+    },
+    {
+      "date": "2026-12-20",
+      "city": "Bengaluru",
+      "point_orders": 157.14540816326544
+    },
+    {
+      "date": "2026-12-20",
+      "city": "Gurugram",
+      "point_orders": 87.68367346938791
+    },
+    {
+      "date": "2026-12-20",
+      "city": "Hyderabad",
+      "point_orders": 78.2602040816328
+    },
+    {
+      "date": "2026-12-20",
+      "city": "Mumbai",
+      "point_orders": 147.74234693877574
+    }
+  ],
+  "backtest_mean_actual_minus_predicted_by_city": {
+    "Bengaluru": 6.910884353741463,
+    "Gurugram": -1.6608843537415008,
+    "Hyderabad": 3.8982993197278715,
+    "Mumbai": 9.905952380952376
+  },
+  "interval_note": "Heuristic centered residual-block 5th\u201395th percentile scenarios from only four out-of-sample weekly blocks; not calibrated prediction intervals. Selection folds also used in calibration; no forecast of a fee or schedule change.",
+  "actual_history": [
+    {
+      "date": "2026-09-28",
+      "city": "Bengaluru",
+      "orders": 203
+    },
+    {
+      "date": "2026-09-28",
+      "city": "Gurugram",
+      "orders": 80
+    },
+    {
+      "date": "2026-09-28",
+      "city": "Hyderabad",
+      "orders": 108
+    },
+    {
+      "date": "2026-09-28",
+      "city": "Mumbai",
+      "orders": 190
+    },
+    {
+      "date": "2026-09-29",
+      "city": "Bengaluru",
+      "orders": 170
+    },
+    {
+      "date": "2026-09-29",
+      "city": "Gurugram",
+      "orders": 89
+    },
+    {
+      "date": "2026-09-29",
+      "city": "Hyderabad",
+      "orders": 86
+    },
+    {
+      "date": "2026-09-29",
+      "city": "Mumbai",
+      "orders": 191
+    },
+    {
+      "date": "2026-09-30",
+      "city": "Bengaluru",
+      "orders": 230
+    },
+    {
+      "date": "2026-09-30",
+      "city": "Gurugram",
+      "orders": 99
+    },
+    {
+      "date": "2026-09-30",
+      "city": "Hyderabad",
+      "orders": 122
+    },
+    {
+      "date": "2026-09-30",
+      "city": "Mumbai",
+      "orders": 184
+    },
+    {
+      "date": "2026-10-01",
+      "city": "Bengaluru",
+      "orders": 186
+    },
+    {
+      "date": "2026-10-01",
+      "city": "Gurugram",
+      "orders": 91
+    },
+    {
+      "date": "2026-10-01",
+      "city": "Hyderabad",
+      "orders": 96
+    },
+    {
+      "date": "2026-10-01",
+      "city": "Mumbai",
+      "orders": 186
+    },
+    {
+      "date": "2026-10-02",
+      "city": "Bengaluru",
+      "orders": 196
+    },
+    {
+      "date": "2026-10-02",
+      "city": "Gurugram",
+      "orders": 90
+    },
+    {
+      "date": "2026-10-02",
+      "city": "Hyderabad",
+      "orders": 84
+    },
+    {
+      "date": "2026-10-02",
+      "city": "Mumbai",
+      "orders": 156
+    },
+    {
+      "date": "2026-10-03",
+      "city": "Bengaluru",
+      "orders": 189
+    },
+    {
+      "date": "2026-10-03",
+      "city": "Gurugram",
+      "orders": 92
+    },
+    {
+      "date": "2026-10-03",
+      "city": "Hyderabad",
+      "orders": 91
+    },
+    {
+      "date": "2026-10-03",
+      "city": "Mumbai",
+      "orders": 151
+    },
+    {
+      "date": "2026-10-04",
+      "city": "Bengaluru",
+      "orders": 213
+    },
+    {
+      "date": "2026-10-04",
+      "city": "Gurugram",
+      "orders": 101
+    },
+    {
+      "date": "2026-10-04",
+      "city": "Hyderabad",
+      "orders": 110
+    },
+    {
+      "date": "2026-10-04",
+      "city": "Mumbai",
+      "orders": 162
+    },
+    {
+      "date": "2026-10-05",
+      "city": "Bengaluru",
+      "orders": 201
+    },
+    {
+      "date": "2026-10-05",
+      "city": "Gurugram",
+      "orders": 100
+    },
+    {
+      "date": "2026-10-05",
+      "city": "Hyderabad",
+      "orders": 79
+    },
+    {
+      "date": "2026-10-05",
+      "city": "Mumbai",
+      "orders": 156
+    },
+    {
+      "date": "2026-10-06",
+      "city": "Bengaluru",
+      "orders": 177
+    },
+    {
+      "date": "2026-10-06",
+      "city": "Gurugram",
+      "orders": 103
+    },
+    {
+      "date": "2026-10-06",
+      "city": "Hyderabad",
+      "orders": 88
+    },
+    {
+      "date": "2026-10-06",
+      "city": "Mumbai",
+      "orders": 166
+    },
+    {
+      "date": "2026-10-07",
+      "city": "Bengaluru",
+      "orders": 178
+    },
+    {
+      "date": "2026-10-07",
+      "city": "Gurugram",
+      "orders": 87
+    },
+    {
+      "date": "2026-10-07",
+      "city": "Hyderabad",
+      "orders": 110
+    },
+    {
+      "date": "2026-10-07",
+      "city": "Mumbai",
+      "orders": 139
+    },
+    {
+      "date": "2026-10-08",
+      "city": "Bengaluru",
+      "orders": 195
+    },
+    {
+      "date": "2026-10-08",
+      "city": "Gurugram",
+      "orders": 92
+    },
+    {
+      "date": "2026-10-08",
+      "city": "Hyderabad",
+      "orders": 78
+    },
+    {
+      "date": "2026-10-08",
+      "city": "Mumbai",
+      "orders": 155
+    },
+    {
+      "date": "2026-10-09",
+      "city": "Bengaluru",
+      "orders": 190
+    },
+    {
+      "date": "2026-10-09",
+      "city": "Gurugram",
+      "orders": 104
+    },
+    {
+      "date": "2026-10-09",
+      "city": "Hyderabad",
+      "orders": 89
+    },
+    {
+      "date": "2026-10-09",
+      "city": "Mumbai",
+      "orders": 168
+    },
+    {
+      "date": "2026-10-10",
+      "city": "Bengaluru",
+      "orders": 197
+    },
+    {
+      "date": "2026-10-10",
+      "city": "Gurugram",
+      "orders": 99
+    },
+    {
+      "date": "2026-10-10",
+      "city": "Hyderabad",
+      "orders": 120
+    },
+    {
+      "date": "2026-10-10",
+      "city": "Mumbai",
+      "orders": 171
+    },
+    {
+      "date": "2026-10-11",
+      "city": "Bengaluru",
+      "orders": 164
+    },
+    {
+      "date": "2026-10-11",
+      "city": "Gurugram",
+      "orders": 102
+    },
+    {
+      "date": "2026-10-11",
+      "city": "Hyderabad",
+      "orders": 85
+    },
+    {
+      "date": "2026-10-11",
+      "city": "Mumbai",
+      "orders": 173
+    },
+    {
+      "date": "2026-10-12",
+      "city": "Bengaluru",
+      "orders": 170
+    },
+    {
+      "date": "2026-10-12",
+      "city": "Gurugram",
+      "orders": 90
+    },
+    {
+      "date": "2026-10-12",
+      "city": "Hyderabad",
+      "orders": 94
+    },
+    {
+      "date": "2026-10-12",
+      "city": "Mumbai",
+      "orders": 164
+    },
+    {
+      "date": "2026-10-13",
+      "city": "Bengaluru",
+      "orders": 213
+    },
+    {
+      "date": "2026-10-13",
+      "city": "Gurugram",
+      "orders": 99
+    },
+    {
+      "date": "2026-10-13",
+      "city": "Hyderabad",
+      "orders": 84
+    },
+    {
+      "date": "2026-10-13",
+      "city": "Mumbai",
+      "orders": 168
+    },
+    {
+      "date": "2026-10-14",
+      "city": "Bengaluru",
+      "orders": 173
+    },
+    {
+      "date": "2026-10-14",
+      "city": "Gurugram",
+      "orders": 101
+    },
+    {
+      "date": "2026-10-14",
+      "city": "Hyderabad",
+      "orders": 114
+    },
+    {
+      "date": "2026-10-14",
+      "city": "Mumbai",
+      "orders": 144
+    },
+    {
+      "date": "2026-10-15",
+      "city": "Bengaluru",
+      "orders": 189
+    },
+    {
+      "date": "2026-10-15",
+      "city": "Gurugram",
+      "orders": 102
+    },
+    {
+      "date": "2026-10-15",
+      "city": "Hyderabad",
+      "orders": 92
+    },
+    {
+      "date": "2026-10-15",
+      "city": "Mumbai",
+      "orders": 168
+    },
+    {
+      "date": "2026-10-16",
+      "city": "Bengaluru",
+      "orders": 181
+    },
+    {
+      "date": "2026-10-16",
+      "city": "Gurugram",
+      "orders": 102
+    },
+    {
+      "date": "2026-10-16",
+      "city": "Hyderabad",
+      "orders": 99
+    },
+    {
+      "date": "2026-10-16",
+      "city": "Mumbai",
+      "orders": 164
+    },
+    {
+      "date": "2026-10-17",
+      "city": "Bengaluru",
+      "orders": 205
+    },
+    {
+      "date": "2026-10-17",
+      "city": "Gurugram",
+      "orders": 95
+    },
+    {
+      "date": "2026-10-17",
+      "city": "Hyderabad",
+      "orders": 79
+    },
+    {
+      "date": "2026-10-17",
+      "city": "Mumbai",
+      "orders": 153
+    },
+    {
+      "date": "2026-10-18",
+      "city": "Bengaluru",
+      "orders": 185
+    },
+    {
+      "date": "2026-10-18",
+      "city": "Gurugram",
+      "orders": 97
+    },
+    {
+      "date": "2026-10-18",
+      "city": "Hyderabad",
+      "orders": 94
+    },
+    {
+      "date": "2026-10-18",
+      "city": "Mumbai",
+      "orders": 172
+    },
+    {
+      "date": "2026-10-19",
+      "city": "Bengaluru",
+      "orders": 170
+    },
+    {
+      "date": "2026-10-19",
+      "city": "Gurugram",
+      "orders": 77
+    },
+    {
+      "date": "2026-10-19",
+      "city": "Hyderabad",
+      "orders": 93
+    },
+    {
+      "date": "2026-10-19",
+      "city": "Mumbai",
+      "orders": 150
+    },
+    {
+      "date": "2026-10-20",
+      "city": "Bengaluru",
+      "orders": 175
+    },
+    {
+      "date": "2026-10-20",
+      "city": "Gurugram",
+      "orders": 101
+    },
+    {
+      "date": "2026-10-20",
+      "city": "Hyderabad",
+      "orders": 91
+    },
+    {
+      "date": "2026-10-20",
+      "city": "Mumbai",
+      "orders": 154
+    },
+    {
+      "date": "2026-10-21",
+      "city": "Bengaluru",
+      "orders": 198
+    },
+    {
+      "date": "2026-10-21",
+      "city": "Gurugram",
+      "orders": 94
+    },
+    {
+      "date": "2026-10-21",
+      "city": "Hyderabad",
+      "orders": 88
+    },
+    {
+      "date": "2026-10-21",
+      "city": "Mumbai",
+      "orders": 147
+    },
+    {
+      "date": "2026-10-22",
+      "city": "Bengaluru",
+      "orders": 163
+    },
+    {
+      "date": "2026-10-22",
+      "city": "Gurugram",
+      "orders": 98
+    },
+    {
+      "date": "2026-10-22",
+      "city": "Hyderabad",
+      "orders": 97
+    },
+    {
+      "date": "2026-10-22",
+      "city": "Mumbai",
+      "orders": 138
+    },
+    {
+      "date": "2026-10-23",
+      "city": "Bengaluru",
+      "orders": 175
+    },
+    {
+      "date": "2026-10-23",
+      "city": "Gurugram",
+      "orders": 98
+    },
+    {
+      "date": "2026-10-23",
+      "city": "Hyderabad",
+      "orders": 90
+    },
+    {
+      "date": "2026-10-23",
+      "city": "Mumbai",
+      "orders": 158
+    },
+    {
+      "date": "2026-10-24",
+      "city": "Bengaluru",
+      "orders": 156
+    },
+    {
+      "date": "2026-10-24",
+      "city": "Gurugram",
+      "orders": 91
+    },
+    {
+      "date": "2026-10-24",
+      "city": "Hyderabad",
+      "orders": 74
+    },
+    {
+      "date": "2026-10-24",
+      "city": "Mumbai",
+      "orders": 151
+    },
+    {
+      "date": "2026-10-25",
+      "city": "Bengaluru",
+      "orders": 184
+    },
+    {
+      "date": "2026-10-25",
+      "city": "Gurugram",
+      "orders": 98
+    },
+    {
+      "date": "2026-10-25",
+      "city": "Hyderabad",
+      "orders": 75
+    },
+    {
+      "date": "2026-10-25",
+      "city": "Mumbai",
+      "orders": 176
+    },
+    {
+      "date": "2026-10-26",
+      "city": "Bengaluru",
+      "orders": 179
+    },
+    {
+      "date": "2026-10-26",
+      "city": "Gurugram",
+      "orders": 77
+    },
+    {
+      "date": "2026-10-26",
+      "city": "Hyderabad",
+      "orders": 79
+    },
+    {
+      "date": "2026-10-26",
+      "city": "Mumbai",
+      "orders": 145
+    },
+    {
+      "date": "2026-10-27",
+      "city": "Bengaluru",
+      "orders": 172
+    },
+    {
+      "date": "2026-10-27",
+      "city": "Gurugram",
+      "orders": 99
+    },
+    {
+      "date": "2026-10-27",
+      "city": "Hyderabad",
+      "orders": 89
+    },
+    {
+      "date": "2026-10-27",
+      "city": "Mumbai",
+      "orders": 162
+    },
+    {
+      "date": "2026-10-28",
+      "city": "Bengaluru",
+      "orders": 178
+    },
+    {
+      "date": "2026-10-28",
+      "city": "Gurugram",
+      "orders": 90
+    },
+    {
+      "date": "2026-10-28",
+      "city": "Hyderabad",
+      "orders": 114
+    },
+    {
+      "date": "2026-10-28",
+      "city": "Mumbai",
+      "orders": 161
+    },
+    {
+      "date": "2026-10-29",
+      "city": "Bengaluru",
+      "orders": 166
+    },
+    {
+      "date": "2026-10-29",
+      "city": "Gurugram",
+      "orders": 80
+    },
+    {
+      "date": "2026-10-29",
+      "city": "Hyderabad",
+      "orders": 83
+    },
+    {
+      "date": "2026-10-29",
+      "city": "Mumbai",
+      "orders": 142
+    },
+    {
+      "date": "2026-10-30",
+      "city": "Bengaluru",
+      "orders": 184
+    },
+    {
+      "date": "2026-10-30",
+      "city": "Gurugram",
+      "orders": 98
+    },
+    {
+      "date": "2026-10-30",
+      "city": "Hyderabad",
+      "orders": 87
+    },
+    {
+      "date": "2026-10-30",
+      "city": "Mumbai",
+      "orders": 152
+    },
+    {
+      "date": "2026-10-31",
+      "city": "Bengaluru",
+      "orders": 184
+    },
+    {
+      "date": "2026-10-31",
+      "city": "Gurugram",
+      "orders": 97
+    },
+    {
+      "date": "2026-10-31",
+      "city": "Hyderabad",
+      "orders": 74
+    },
+    {
+      "date": "2026-10-31",
+      "city": "Mumbai",
+      "orders": 139
+    },
+    {
+      "date": "2026-11-01",
+      "city": "Bengaluru",
+      "orders": 167
+    },
+    {
+      "date": "2026-11-01",
+      "city": "Gurugram",
+      "orders": 91
+    },
+    {
+      "date": "2026-11-01",
+      "city": "Hyderabad",
+      "orders": 88
+    },
+    {
+      "date": "2026-11-01",
+      "city": "Mumbai",
+      "orders": 161
+    },
+    {
+      "date": "2026-11-02",
+      "city": "Bengaluru",
+      "orders": 166
+    },
+    {
+      "date": "2026-11-02",
+      "city": "Gurugram",
+      "orders": 100
+    },
+    {
+      "date": "2026-11-02",
+      "city": "Hyderabad",
+      "orders": 98
+    },
+    {
+      "date": "2026-11-02",
+      "city": "Mumbai",
+      "orders": 157
+    },
+    {
+      "date": "2026-11-03",
+      "city": "Bengaluru",
+      "orders": 193
+    },
+    {
+      "date": "2026-11-03",
+      "city": "Gurugram",
+      "orders": 84
+    },
+    {
+      "date": "2026-11-03",
+      "city": "Hyderabad",
+      "orders": 82
+    },
+    {
+      "date": "2026-11-03",
+      "city": "Mumbai",
+      "orders": 166
+    },
+    {
+      "date": "2026-11-04",
+      "city": "Bengaluru",
+      "orders": 169
+    },
+    {
+      "date": "2026-11-04",
+      "city": "Gurugram",
+      "orders": 96
+    },
+    {
+      "date": "2026-11-04",
+      "city": "Hyderabad",
+      "orders": 84
+    },
+    {
+      "date": "2026-11-04",
+      "city": "Mumbai",
+      "orders": 153
+    },
+    {
+      "date": "2026-11-05",
+      "city": "Bengaluru",
+      "orders": 144
+    },
+    {
+      "date": "2026-11-05",
+      "city": "Gurugram",
+      "orders": 105
+    },
+    {
+      "date": "2026-11-05",
+      "city": "Hyderabad",
+      "orders": 99
+    },
+    {
+      "date": "2026-11-05",
+      "city": "Mumbai",
+      "orders": 174
+    },
+    {
+      "date": "2026-11-06",
+      "city": "Bengaluru",
+      "orders": 176
+    },
+    {
+      "date": "2026-11-06",
+      "city": "Gurugram",
+      "orders": 92
+    },
+    {
+      "date": "2026-11-06",
+      "city": "Hyderabad",
+      "orders": 88
+    },
+    {
+      "date": "2026-11-06",
+      "city": "Mumbai",
+      "orders": 168
+    },
+    {
+      "date": "2026-11-07",
+      "city": "Bengaluru",
+      "orders": 179
+    },
+    {
+      "date": "2026-11-07",
+      "city": "Gurugram",
+      "orders": 96
+    },
+    {
+      "date": "2026-11-07",
+      "city": "Hyderabad",
+      "orders": 89
+    },
+    {
+      "date": "2026-11-07",
+      "city": "Mumbai",
+      "orders": 165
+    },
+    {
+      "date": "2026-11-08",
+      "city": "Bengaluru",
+      "orders": 190
+    },
+    {
+      "date": "2026-11-08",
+      "city": "Gurugram",
+      "orders": 81
+    },
+    {
+      "date": "2026-11-08",
+      "city": "Hyderabad",
+      "orders": 89
+    },
+    {
+      "date": "2026-11-08",
+      "city": "Mumbai",
+      "orders": 154
+    },
+    {
+      "date": "2026-11-09",
+      "city": "Bengaluru",
+      "orders": 145
+    },
+    {
+      "date": "2026-11-09",
+      "city": "Gurugram",
+      "orders": 104
+    },
+    {
+      "date": "2026-11-09",
+      "city": "Hyderabad",
+      "orders": 100
+    },
+    {
+      "date": "2026-11-09",
+      "city": "Mumbai",
+      "orders": 160
+    },
+    {
+      "date": "2026-11-10",
+      "city": "Bengaluru",
+      "orders": 166
+    },
+    {
+      "date": "2026-11-10",
+      "city": "Gurugram",
+      "orders": 93
+    },
+    {
+      "date": "2026-11-10",
+      "city": "Hyderabad",
+      "orders": 74
+    },
+    {
+      "date": "2026-11-10",
+      "city": "Mumbai",
+      "orders": 189
+    },
+    {
+      "date": "2026-11-11",
+      "city": "Bengaluru",
+      "orders": 172
+    },
+    {
+      "date": "2026-11-11",
+      "city": "Gurugram",
+      "orders": 91
+    },
+    {
+      "date": "2026-11-11",
+      "city": "Hyderabad",
+      "orders": 92
+    },
+    {
+      "date": "2026-11-11",
+      "city": "Mumbai",
+      "orders": 149
+    },
+    {
+      "date": "2026-11-12",
+      "city": "Bengaluru",
+      "orders": 171
+    },
+    {
+      "date": "2026-11-12",
+      "city": "Gurugram",
+      "orders": 94
+    },
+    {
+      "date": "2026-11-12",
+      "city": "Hyderabad",
+      "orders": 94
+    },
+    {
+      "date": "2026-11-12",
+      "city": "Mumbai",
+      "orders": 151
+    },
+    {
+      "date": "2026-11-13",
+      "city": "Bengaluru",
+      "orders": 158
+    },
+    {
+      "date": "2026-11-13",
+      "city": "Gurugram",
+      "orders": 91
+    },
+    {
+      "date": "2026-11-13",
+      "city": "Hyderabad",
+      "orders": 85
+    },
+    {
+      "date": "2026-11-13",
+      "city": "Mumbai",
+      "orders": 171
+    },
+    {
+      "date": "2026-11-14",
+      "city": "Bengaluru",
+      "orders": 174
+    },
+    {
+      "date": "2026-11-14",
+      "city": "Gurugram",
+      "orders": 99
+    },
+    {
+      "date": "2026-11-14",
+      "city": "Hyderabad",
+      "orders": 86
+    },
+    {
+      "date": "2026-11-14",
+      "city": "Mumbai",
+      "orders": 165
+    },
+    {
+      "date": "2026-11-15",
+      "city": "Bengaluru",
+      "orders": 188
+    },
+    {
+      "date": "2026-11-15",
+      "city": "Gurugram",
+      "orders": 90
+    },
+    {
+      "date": "2026-11-15",
+      "city": "Hyderabad",
+      "orders": 92
+    },
+    {
+      "date": "2026-11-15",
+      "city": "Mumbai",
+      "orders": 123
+    },
+    {
+      "date": "2026-11-16",
+      "city": "Bengaluru",
+      "orders": 182
+    },
+    {
+      "date": "2026-11-16",
+      "city": "Gurugram",
+      "orders": 92
+    },
+    {
+      "date": "2026-11-16",
+      "city": "Hyderabad",
+      "orders": 83
+    },
+    {
+      "date": "2026-11-16",
+      "city": "Mumbai",
+      "orders": 142
+    },
+    {
+      "date": "2026-11-17",
+      "city": "Bengaluru",
+      "orders": 186
+    },
+    {
+      "date": "2026-11-17",
+      "city": "Gurugram",
+      "orders": 79
+    },
+    {
+      "date": "2026-11-17",
+      "city": "Hyderabad",
+      "orders": 80
+    },
+    {
+      "date": "2026-11-17",
+      "city": "Mumbai",
+      "orders": 171
+    },
+    {
+      "date": "2026-11-18",
+      "city": "Bengaluru",
+      "orders": 173
+    },
+    {
+      "date": "2026-11-18",
+      "city": "Gurugram",
+      "orders": 97
+    },
+    {
+      "date": "2026-11-18",
+      "city": "Hyderabad",
+      "orders": 96
+    },
+    {
+      "date": "2026-11-18",
+      "city": "Mumbai",
+      "orders": 185
+    },
+    {
+      "date": "2026-11-19",
+      "city": "Bengaluru",
+      "orders": 144
+    },
+    {
+      "date": "2026-11-19",
+      "city": "Gurugram",
+      "orders": 88
+    },
+    {
+      "date": "2026-11-19",
+      "city": "Hyderabad",
+      "orders": 84
+    },
+    {
+      "date": "2026-11-19",
+      "city": "Mumbai",
+      "orders": 131
+    },
+    {
+      "date": "2026-11-20",
+      "city": "Bengaluru",
+      "orders": 178
+    },
+    {
+      "date": "2026-11-20",
+      "city": "Gurugram",
+      "orders": 98
+    },
+    {
+      "date": "2026-11-20",
+      "city": "Hyderabad",
+      "orders": 73
+    },
+    {
+      "date": "2026-11-20",
+      "city": "Mumbai",
+      "orders": 167
+    },
+    {
+      "date": "2026-11-21",
+      "city": "Bengaluru",
+      "orders": 182
+    },
+    {
+      "date": "2026-11-21",
+      "city": "Gurugram",
+      "orders": 82
+    },
+    {
+      "date": "2026-11-21",
+      "city": "Hyderabad",
+      "orders": 75
+    },
+    {
+      "date": "2026-11-21",
+      "city": "Mumbai",
+      "orders": 166
+    },
+    {
+      "date": "2026-11-22",
+      "city": "Bengaluru",
+      "orders": 178
+    },
+    {
+      "date": "2026-11-22",
+      "city": "Gurugram",
+      "orders": 83
+    },
+    {
+      "date": "2026-11-22",
+      "city": "Hyderabad",
+      "orders": 94
+    },
+    {
+      "date": "2026-11-22",
+      "city": "Mumbai",
+      "orders": 149
+    }
+  ]
+}

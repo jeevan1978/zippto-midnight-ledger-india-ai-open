@@ -1,0 +1,44 @@
+{
+  "build_fingerprint": "abcb1f5599a0d8367c1015fb27b372ea714bfd1265fb2e804c8d7ed0ea842946",
+  "dataset_sha256": "51695f151f550dbf3268389acac242c2fae7973002977125c353b34df342946e",
+  "code_sha256": {
+    "src/pipeline.py": "2df5a1eae4a943cf2a3d985134b18b93624638a83f586b7bd86689517e452b91",
+    "src/reconcile.py": "48bf4efcc76dd55f396d202ca98b87481efdcb2b71c5a37f433742b62717903f",
+    "requirements.txt": "c2dac561d3dcd972cf40b1f6fdf33ef3eaedf1a18cc33091458d87d03136faf5",
+    "sql/01_normalize.sql": "4616562a889035ee8db4f123ad854f062bc4a6991740b0216e948dadb79d727a",
+    "sql/02_deduplicate.sql": "56952688e417f84457aecfe79edd807f58deddc0231787a3cf78ad27cd0e8636",
+    "sql/03_clean_facts.sql": "4cd28f458b2bab3aebf1643533bf391043756f85c1b41155f2a0a0654a6f1fb8",
+    "sql/04_store_nights.sql": "9b664764f4c8ae1982b8b3ab4e6f6cb5bd5e5d974d7febf366bc5c9e7188e075"
+  },
+  "evidence_sha256": {
+    "g2_audit.csv": "fa8e3e86e20dd53fd955c834cb7d98c2edb9967ee2d10182c1788d6e94e1b419",
+    "g2_independent_reconciliation.json": "b95e44cbae4fdaf87d8ec3e14db3e21d74eed2c449eff7cbeb1c8253648e9980",
+    "g2_pipeline_summary.json": "253a1e2de1259b3b01c4e672bfcd28789b264f1663229f2c9328f0d201bf49e0"
+  },
+  "counts": {
+    "raw_rows": 340249,
+    "exact_duplicate_rows": 1133,
+    "duplicate_rows": 3702,
+    "canonical_events": 336547,
+    "raw_test_rows": 917,
+    "canonical_test_events": 900,
+    "non_test_events": 335647,
+    "cancelled_events": 8661,
+    "refund_events": 10005,
+    "delivered_orders": 316981,
+    "raw_utc_rows": 102224,
+    "raw_city_alias_rows": 102359,
+    "raw_night_band_flips": 17710,
+    "refund_band_flips": 4303,
+    "refund_launch_flips": 33,
+    "eligible_store_nights": 896,
+    "empty_store_nights": 0,
+    "assigned_users": 42000,
+    "fixed_store_cost_inr": 2060800,
+    "free_users": 21098,
+    "control_users": 20902,
+    "raw_refund_events": 10128,
+    "semantic_duplicate_rows": 2569
+  },
+  "independent_reconciliation": "PASS"
+}

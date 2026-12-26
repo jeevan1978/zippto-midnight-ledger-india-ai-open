@@ -1,0 +1,15 @@
+{
+  "g2_build_fingerprint": "abcb1f5599a0d8367c1015fb27b372ea714bfd1265fb2e804c8d7ed0ea842946",
+  "g3_evidence_sha256": "5469c6e0ecfc52b6fa1f9cb502d121f5291073bc21d3266eb9ecdcaef9d10fd3",
+  "assigned_user_rows": 42000,
+  "private_week_rows": 336000,
+  "g3_reconciliation": "PASS",
+  "independent_pandas": {
+    "user_rows": 42000,
+    "user_week_rows": 336000,
+    "daily_city_rows": 224,
+    "status": "PASS"
+  },
+  "seed": 20261221,
+  "bootstrap_reps": 5000
+}

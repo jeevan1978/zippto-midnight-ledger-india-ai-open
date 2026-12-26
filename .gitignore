@@ -1,0 +1,18 @@
+# All source and row-level data are private
+/raw/
+/data/
+/private/
+*.zip
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.csv
+# Only explicitly safe aggregate audit outputs
+!evidence/g2_audit.csv
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+/submission/

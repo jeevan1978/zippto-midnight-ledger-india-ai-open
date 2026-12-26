@@ -1,0 +1,184 @@
+{
+  "city_arm": [
+    {
+      "city": "Bengaluru",
+      "experiment_group": "control",
+      "assigned_users": 7119,
+      "night_orders": 4731,
+      "variable_cm": 292520.9698000001,
+      "variable_cm_per_order": 61.83068480236738,
+      "actual_order_share_fixed": 242445.23626358854,
+      "standardized_assigned_city_fixed": 255162.71044942256,
+      "actual_order_share_full_cm": 50075.73353641154,
+      "standardized_full_cm": 37358.259350577515,
+      "standardized_full_cm_per_order": 7.896482635928454
+    },
+    {
+      "city": "Bengaluru",
+      "experiment_group": "free_delivery",
+      "assigned_users": 7255,
+      "night_orders": 5339,
+      "variable_cm": 204863.3074,
+      "variable_cm_per_order": 38.37110084285447,
+      "actual_order_share_fixed": 272754.76373641146,
+      "standardized_assigned_city_fixed": 260037.2895505774,
+      "actual_order_share_full_cm": -67891.45633641147,
+      "standardized_full_cm": -55173.982150577416,
+      "standardized_full_cm_per_order": -10.334141627753777
+    },
+    {
+      "city": "Gurugram",
+      "experiment_group": "control",
+      "assigned_users": 3798,
+      "night_orders": 2385,
+      "variable_cm": 145672.10820000002,
+      "variable_cm_per_order": 61.0784520754717,
+      "actual_order_share_fixed": 234251.8316579132,
+      "standardized_assigned_city_fixed": 259961.41889198887,
+      "actual_order_share_full_cm": -88579.72345791318,
+      "standardized_full_cm": -114289.31069198885,
+      "standardized_full_cm_per_order": -47.92004641173537
+    },
+    {
+      "city": "Gurugram",
+      "experiment_group": "free_delivery",
+      "assigned_users": 3729,
+      "night_orders": 2854,
+      "variable_cm": 104147.94,
+      "variable_cm_per_order": 36.49192011212334,
+      "actual_order_share_fixed": 280948.16834208684,
+      "standardized_assigned_city_fixed": 255238.58110801116,
+      "actual_order_share_full_cm": -176800.22834208683,
+      "standardized_full_cm": -151090.64110801116,
+      "standardized_full_cm_per_order": -52.93995834198008
+    },
+    {
+      "city": "Hyderabad",
+      "experiment_group": "control",
+      "assigned_users": 3731,
+      "night_orders": 2406,
+      "variable_cm": 152246.062,
+      "variable_cm_per_order": 63.277665004156276,
+      "actual_order_share_fixed": 244246.54983915,
+      "standardized_assigned_city_fixed": 257738.160364709,
+      "actual_order_share_full_cm": -92000.48783914998,
+      "standardized_full_cm": -105492.098364709,
+      "standardized_full_cm_per_order": -43.84542741675354
+    },
+    {
+      "city": "Hyderabad",
+      "experiment_group": "free_delivery",
+      "assigned_users": 3727,
+      "night_orders": 2655,
+      "variable_cm": 99057.7636,
+      "variable_cm_per_order": 37.30989212806026,
+      "actual_order_share_fixed": 270953.4501608501,
+      "standardized_assigned_city_fixed": 257461.83963529096,
+      "actual_order_share_full_cm": -171895.68656085007,
+      "standardized_full_cm": -158404.07603529096,
+      "standardized_full_cm_per_order": -59.66255217901731
+    },
+    {
+      "city": "Mumbai",
+      "experiment_group": "control",
+      "assigned_users": 6254,
+      "night_orders": 4067,
+      "variable_cm": 251878.8502,
+      "variable_cm_per_order": 61.93234575854438,
+      "actual_order_share_fixed": 234365.85705766105,
+      "standardized_assigned_city_fixed": 254889.70809271417,
+      "actual_order_share_full_cm": 17512.993142338935,
+      "standardized_full_cm": -3010.857892714179,
+      "standardized_full_cm_per_order": -0.7403142101583917
+    },
+    {
+      "city": "Mumbai",
+      "experiment_group": "free_delivery",
+      "assigned_users": 6387,
+      "night_orders": 4906,
+      "variable_cm": 178899.5692,
+      "variable_cm_per_order": 36.46546457399103,
+      "actual_order_share_fixed": 280834.14294233895,
+      "standardized_assigned_city_fixed": 260310.29190728583,
+      "actual_order_share_full_cm": -101934.57374233895,
+      "standardized_full_cm": -81410.72270728584,
+      "standardized_full_cm_per_order": -16.594113882447175
+    }
+  ],
+  "arm_totals": [
+    {
+      "assigned_users": 20902,
+      "night_orders": 13589,
+      "variable_cm": 842317.9902000001,
+      "actual_order_share_fixed": 955309.4748183128,
+      "standardized_assigned_city_fixed": 1027751.9977988346,
+      "actual_order_share_full_cm": -112991.48461831268,
+      "standardized_full_cm": -185434.00759883452,
+      "experiment_group": "control",
+      "variable_cm_per_order": 61.98528149238356,
+      "actual_order_share_full_cm_per_order": -8.314922703533203,
+      "standardized_full_cm_per_order": -13.645890617325374
+    },
+    {
+      "assigned_users": 21098,
+      "night_orders": 15754,
+      "variable_cm": 586968.5802,
+      "actual_order_share_fixed": 1105490.5251816874,
+      "standardized_assigned_city_fixed": 1033048.0022011653,
+      "actual_order_share_full_cm": -518521.94498168735,
+      "standardized_full_cm": -446079.4220011654,
+      "experiment_group": "free_delivery",
+      "variable_cm_per_order": 37.25838391519614,
+      "actual_order_share_full_cm_per_order": -32.91366922570061,
+      "standardized_full_cm_per_order": -28.31531179390411
+    }
+  ],
+  "late_paid_city_accounting": [
+    {
+      "city": "Bengaluru",
+      "orders": 1202,
+      "variable_cm": 73443.1732,
+      "control_share": 0.4952692361207736,
+      "standardized_control_fixed": 63790.67761235564,
+      "standardized_control_cm_per_order": 8.030362385727424
+    },
+    {
+      "city": "Gurugram",
+      "orders": 607,
+      "variable_cm": 38605.1542,
+      "control_share": 0.5045834994021523,
+      "standardized_control_fixed": 64990.35472299722,
+      "standardized_control_cm_per_order": -43.46820514497071
+    },
+    {
+      "city": "Hyderabad",
+      "orders": 598,
+      "variable_cm": 38088.7006,
+      "control_share": 0.5002681684097613,
+      "standardized_control_fixed": 64434.54009117725,
+      "standardized_control_cm_per_order": -44.05658777788839
+    },
+    {
+      "city": "Mumbai",
+      "orders": 1065,
+      "variable_cm": 66356.9998,
+      "control_share": 0.49473934024206945,
+      "standardized_control_fixed": 63722.42702317854,
+      "standardized_control_cm_per_order": 2.4737772552314214
+    }
+  ],
+  "night_sla_by_arm": [
+    {
+      "experiment_group": "control",
+      "orders": 13589,
+      "on_time_pct": 80.25608948414158
+    },
+    {
+      "experiment_group": "free_delivery",
+      "orders": 15754,
+      "on_time_pct": 80.36054335406881
+    }
+  ],
+  "actual_order_share_residual_fixed": 0.0,
+  "notes": "Accounting allocations only: fixed store cost by actual order shares and separately prespecified preassigned city shares; not a causal cost effect."
+}

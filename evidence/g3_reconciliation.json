@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "question_count": 12,
+  "order_financial_rows_compared": 316981,
+  "aggregate_rows_compared": {
+    "rollup": 90,
+    "hourly": 110,
+    "empty_nights": 0,
+    "break_even": 5,
+    "hourly_coverage": 120
+  },
+  "currency_unit": "INR, calculations exact at 1/10000 INR except ratios and allocated hourly fixed",
+  "g2_build_fingerprint": "abcb1f5599a0d8367c1015fb27b372ea714bfd1265fb2e804c8d7ed0ea842946",
+  "input_sha256": "51695f151f550dbf3268389acac242c2fae7973002977125c353b34df342946e",
+  "contract": "v1.1",
+  "notes": "Pandas recomputed from untouched CSVs; all 12 queries and city/weekly/hourly and break-even aggregates reconciled. No user-level output."
+}
