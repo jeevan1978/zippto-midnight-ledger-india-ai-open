@@ -8,6 +8,8 @@ An interactive analysis of Zippto's midnight-to-4 AM delivery economics and rand
 
 [Open the live Midnight Ledger dashboard](https://zippto-midnight-ledger.streamlit.app/)
 
+[Submission report with CFO memo](report/Submission_Report.pdf)
+
 ## Run locally
 
 Use Python 3.12 from the repository root.
