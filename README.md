@@ -10,6 +10,8 @@ An interactive analysis of Zippto's midnight-to-4 AM delivery economics and rand
 
 [Submission report with CFO memo](report/Submission_Report.pdf)
 
+[Shared report on Google Drive](https://drive.google.com/file/d/1BqczgAevpIw2pMatiBer1f_3EIb1Yebo/view?usp=sharing)
+
 ## Run locally
 
 Use Python 3.12 from the repository root.
